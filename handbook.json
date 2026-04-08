@@ -1,0 +1,21 @@
+{
+  "name": "Strategic Thinking Handbook",
+  "repository": "Ajay-Resources",
+  "organization": "Ajay-Resources",
+  "category": "strategy",
+  "type": "knowledge-handbook",
+  "description": "Strategic thinking, decision-making, and innovation frameworks",
+  "tags": [
+    "handbook",
+    "standards",
+    "principles",
+    "strategy",
+    "ajay-resources"
+  ],
+  "version": "1.0.0",
+  "created": "2026-04-08",
+  "updated": "2026-04-08",
+  "license": "MIT",
+  "author": "Ajay Prajapat",
+  "status": "active"
+}
